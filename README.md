@@ -1,5 +1,5 @@
 Hi I'm Aliza Ghani 
-Currently an Electrical Engineering sophomore at NUST 
+Currently an Electrical Engineering seniorat NUST 
 
 
 How to reach me: alizaghani222@gmail.com
